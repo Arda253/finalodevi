@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#FFF3E0">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="İŞLETME KAYDI"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#E65100"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/etRegName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Dükkan Adı"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etRegCity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="İl"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etRegDistrict"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="İlçe"
+        android:minHeight="48dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etRegNo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="İşletme Kayıt No (6 Hane)"
+        android:inputType="number"
+        android:maxLength="6"
+        android:minHeight="48dp"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnCompleteRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KAYDI TAMAMLA"
+        android:backgroundTint="#FF9800"
+        android:textStyle="bold"/>
+
+</LinearLayout>
